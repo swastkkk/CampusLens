@@ -1,0 +1,8 @@
+{
+  "name": "campuslens-frontend",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  }
+}
